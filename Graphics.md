@@ -1,4 +1,4 @@
-Toda a vizualização é baseada nos gráficos: o menu inicial, o background, os obstáculos, personagens e palavras escritas.
+É interessante uma visualização baseada nos gráficos.
 
 As imagens utilizadas estão disponíveis em 'resources/graphics'.
 
